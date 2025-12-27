@@ -1,0 +1,64 @@
+{
+  "site": {
+    "name": "URBAN PROJET 77",
+    "tagline": "Bureau d'étude VRD & Paysagiste en Seine-et-Marne",
+    "url": "https://urbanprojet77.com",
+    "locale": "fr_FR"
+  },
+  "business": {
+    "legalName": "URBAN PROJET 77",
+    "address": {
+      "street": "122B Rue de Vaux",
+      "city": "Chamigny",
+      "postalCode": "77260",
+      "department": "Seine-et-Marne",
+      "departmentCode": "77",
+      "country": "France"
+    },
+    "email": "contact@urbanprojet77.com",
+    "phone": "09 51 68 80 67",
+    "siret": ""
+  },
+  "seo": {
+    "primaryKeywords": [
+      "bureau d'étude VRD 77",
+      "paysagiste Seine-et-Marne",
+      "conception maison individuelle 77",
+      "video 3d maison 77",
+      "architecte video 3d"
+    ],
+    "localKeywords": [
+      "Chamigny",
+      "Meaux",
+      "Coulommiers",
+      "Provins",
+      "Fontainebleau",
+      "Château-Thierry",
+      "Épernay",
+      "Reims",
+      "La Ferté-sous-Jouarre",
+      "Sézanne"
+    ],
+    "services": [
+      "aménagement paysager",
+      "VRD",
+      "conception maisons individuelles",
+      "permis de construire",
+      "video 3d maison"
+    ]
+  },
+  "navigation": {
+    "main": [
+      { "label": "Accueil", "href": "/" },
+      { "label": "Aménagements paysagers & VRD", "href": "/amenagements-paysagers-vrd" },
+      { "label": "Conception de maisons", "href": "/conception-maisons" },
+      { "label": "Vidéo 3D Maison", "href": "/video-3d-maison" },
+      { "label": "Architecte", "href": "/architecte" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "footer": [
+      { "label": "Mentions légales", "href": "/mentions-legales" },
+      { "label": "Politique de confidentialité", "href": "/politique-confidentialite" }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "title": "Bienvenue sur URBAN PROJET 77 !",
+    "subtitle": "Concevoir et valoriser les espaces de vie de demain.",
+    "tagline": "Bienvenue sur URBAN PROJET 77 ! Concevoir et valoriser les espaces de vie de demain."
+  },
+  "services": [
+    {
+      "id": "vrd",
+      "title": "Aménagements paysagers et VRD",
+      "subtitle": "(Voiries et Réseaux Divers)",
+      "description": "Bureau d'étude spécialisé en aménagements paysagers et VRD en Seine-et-Marne.",
+      "link": "/amenagements-paysagers-vrd",
+      "image": "/images/service-vrd.jpg"
+    },
+    {
+      "id": "maisons",
+      "title": "Conception de maisons individuelles",
+      "subtitle": "et aménagements associés",
+      "description": "Conception et accompagnement pour vos projets de construction en Seine-et-Marne.",
+      "link": "/conception-maisons",
+      "image": "/images/hero-landscape.jpg"
+    }
+  ],
+  "cta": {
+    "title": "Besoin d'un projet d'aménagement ou d'une maison bien conçue ?",
+    "description": "URBAN PROJET 77 met son expertise à votre disposition pour concevoir des solutions sur mesure, durables et parfaitement adaptées à vos besoins.",
+    "buttonText": "Contactez-nous",
+    "buttonLink": "/contact"
+  },
+  "contact": {
+    "email": "contact@urbanprojet77.com",
+    "phone": "09 51 68 80 67",
+    "address": "122B Rue de Vaux, 77260 Chamigny"
+  },
+  "logo": "/images/logo-up77.jpg",
+  "metaTitle": "Bureau d'étude en aménagement paysager et VRD, conception maisons individuelles | URBAN PROJET 77",
+  "metaDescription": "Bureau d'étude, projet d'aménagement paysager et VRD (voiries et réseaux divers), conception maisons individuelles.\nURBAN PROJET 77 réalise la conception des vos maisons individuelles, aménagements paysagers et travaux VRD en Seine-et-Marne. Qualité, expertise et accompagnement complet."
+}

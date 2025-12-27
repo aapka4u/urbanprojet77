@@ -1,0 +1,22 @@
+{
+  "name": "URBAN PROJET 77",
+  "short_name": "UP77",
+  "description": "Bureau d'étude VRD & Paysagiste en Seine-et-Marne",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

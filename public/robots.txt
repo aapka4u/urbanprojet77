@@ -1,0 +1,25 @@
+# URBAN PROJET 77 - robots.txt
+# https://urbanprojet77.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://urbanprojet77.com/sitemap.xml
+
+# Block admin/API paths (if any)
+Disallow: /api/
+
+# Block draft/temp files
+Disallow: /*.json$
+Disallow: /_next/
+
+# Allow all major crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
